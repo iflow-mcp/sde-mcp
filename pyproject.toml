@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "sde-mcp-server"
+name = "iflow-mcp_sde-mcp-server"
 version = "0.1.0"
 description = "A Model Context Protocol server for SD Elements API integration"
 readme = "README.md"
